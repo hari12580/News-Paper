@@ -1,0 +1,48 @@
+    body {
+            font-family: Arial, sans-serif;
+            background: white;
+            }
+            .page {
+            background: white;
+            width: 800px;
+            height: 1100px;
+            margin: 20px auto;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            animation: scale-up 0.5s linear;
+            }
+            h1 {
+            text-align: center;
+            text-shadow: 3px 3px 3px red;
+            border-bottom: 2px solid black;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            }
+            h2 {
+                text-align: center;
+            color: darkred;
+            }
+            img {
+            max-width: 100%;
+            /* display: block; */
+            margin: 10px auto;
+            }
+            p {
+            text-align: justify;
+            line-height: 1.6;
+            }
+            .moral {
+            font-weight: bold;
+            margin-top: 10px;
+            padding: 10px;
+            background: white;
+            border-left: 5px solid red;
+            }
+            .columns {
+            column-count: 2;
+            column-gap: 30px;
+            }
+    @keyframes scale-up{
+        0%{transform: scale(1%);}
+        100%{transform: scale(100%);}
+    }
